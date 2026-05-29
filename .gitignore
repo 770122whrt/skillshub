@@ -1,0 +1,18 @@
+# Claude Code local settings
+.claude/
+.remember/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+
+# Output data
+output/

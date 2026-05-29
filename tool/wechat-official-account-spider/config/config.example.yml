@@ -1,0 +1,17 @@
+# 微信公众号爬虫配置文件
+# 复制为config.yml即可生效
+
+## 登录配置
+cache_file: "../config/wechat_cache.json"  # 登录缓存文件路径，迁移时复制这个文件即可保留登录状态
+cache_expire_hours: 24  # 登录缓存有效期，单位小时
+
+## 爬取配置
+default_pages: 10  # 默认爬取页数
+default_days: 30  # 默认爬取最近N天的文章
+request_interval: 10  # 请求间隔，单位秒，建议不小于5避免被封
+fetch_content: true  # 默认是否爬取正文内容（true/false）
+convert_markdown: true  # 是否自动将正文转为Markdown格式
+
+## 输出配置
+output_dir: "../output"  # 默认输出目录
+output_encoding: "utf-8-sig"  # 输出文件编码，默认utf-8-sig兼容Excel

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Contract Audit"
+  short_description: "Audit docs for codebase drift."
+  default_prompt: "Use $documentation-contract-audit to check this repository for documentation contract drift and propose a minimal repair plan."

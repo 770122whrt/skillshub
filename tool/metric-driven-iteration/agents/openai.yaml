@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metric-Driven Iteration"
+  short_description: "TDD and autoresearch workflow for measurable iteration."
+  default_prompt: "Use $metric-driven-iteration to define goals, metrics, tests, and a small validated iteration loop before changing code or writing."

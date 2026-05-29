@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Research Writing Prompts"
+  short_description: "Chinese and English academic writing prompt workflows."
+  default_prompt: "Use $awesome-ai-research-writing to polish this thesis or research-paper section with the right prompt workflow."

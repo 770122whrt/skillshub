@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fast Architecture Review"
+  short_description: "Fast project architecture scan before implementation."
+  default_prompt: "Use $fast-architecture-review to quickly read this codebase and summarize its architecture, boundaries, risks, and verification path."

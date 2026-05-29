@@ -1,0 +1,3 @@
+display_name: Paper Review Cross Validation
+short_description: Cross-check papers and thesis drafts.
+default_prompt: Review this paper with cross-validation: contribution, claims, evidence, experiments, citations, writing, venue fit, and prioritized revisions.

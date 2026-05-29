@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Codex Installation"
+  short_description: "Risk gate for installing skills, plugins, MCPs, and harnesses."
+  default_prompt: "Use $safe-codex-installation before installing or updating any skill, plugin, MCP server, harness, hook, or Codex configuration."
